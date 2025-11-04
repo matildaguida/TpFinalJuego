@@ -3,7 +3,7 @@ let player;
 let projectiles = [];
 let enemies = [];
 let bgImg, playerImg, enemyImg, shootSound;
-
+//
 // ---- CLASE JUGADOR ----
 class Player {
   constructor() {
